@@ -1,0 +1,590 @@
+{
+ "categories": [
+  {
+   "id": "c1",
+   "name": "Solar Panels",
+   "slug": "solar-panels",
+   "description": "Photovoltaic modules for rooftop, ground and carport arrays.",
+   "image": "/media/panel-b.jpg"
+  },
+  {
+   "id": "c2",
+   "name": "Lithium-Ion Batteries",
+   "slug": "lithium-batteries",
+   "description": "Lithium energy storage, including LiFePO4 units.",
+   "image": "/media/bat-cworth-48v.jpg"
+  },
+  {
+   "id": "c3",
+   "name": "Inverters",
+   "slug": "inverters",
+   "description": "Inverters and all-in-one power units.",
+   "image": "/media/inv-srne-aio.jpg"
+  },
+  {
+   "id": "c4",
+   "name": "Solar Accessories",
+   "slug": "solar-accessories",
+   "description": "Protection devices, cabling and mounting items.",
+   "image": "/media/db-a.jpg"
+  },
+  {
+   "id": "c5",
+   "name": "Electrical Equipment",
+   "slug": "electrical-equipment",
+   "description": "Distribution and switching equipment.",
+   "image": "/media/db-b.jpg"
+  }
+ ],
+ "products": [
+  {
+   "id": "p1",
+   "name": "Large-Format Solar Panel",
+   "slug": "large-format-solar-panel",
+   "categoryId": "c1",
+   "summary": "High-output photovoltaic module. Ask us for the current wattage options.",
+   "description": "High-output photovoltaic module. Ask us for the current wattage options. Contact us to confirm specifications, availability and pricing, and to check that it suits your system.",
+   "price": null,
+   "availability": "on_request",
+   "stock": 0,
+   "images": [
+    "/media/panel-b.jpg",
+    "/media/panel-a.jpg"
+   ],
+   "specs": [
+    {
+     "label": "Type",
+     "value": "Photovoltaic module"
+    },
+    {
+     "label": "Wattage",
+     "value": "Confirm on enquiry"
+    }
+   ],
+   "published": true,
+   "featured": true,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  {
+   "id": "p2",
+   "name": "Solar Panel (Bulk Supply)",
+   "slug": "solar-panel-bulk-supply",
+   "categoryId": "c1",
+   "summary": "Panels for larger installations, supplied by quantity.",
+   "description": "Panels for larger installations, supplied by quantity. Contact us to confirm specifications, availability and pricing, and to check that it suits your system.",
+   "price": null,
+   "availability": "on_request",
+   "stock": 0,
+   "images": [
+    "/media/panel-pair.jpg",
+    "/media/panel-stack.jpg"
+   ],
+   "specs": [
+    {
+     "label": "Supply",
+     "value": "By quantity"
+    },
+    {
+     "label": "Wattage",
+     "value": "Confirm on enquiry"
+    }
+   ],
+   "published": true,
+   "featured": false,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  {
+   "id": "p3",
+   "name": "Cworth Energy LBF-48300C Battery",
+   "slug": "cworth-energy-lbf-48300c-battery",
+   "categoryId": "c2",
+   "summary": "Floor-standing lithium battery cabinet.",
+   "description": "Floor-standing lithium battery cabinet. Contact us to confirm specifications, availability and pricing, and to check that it suits your system.",
+   "price": null,
+   "availability": "on_request",
+   "stock": 0,
+   "images": [
+    "/media/bat-cworth-48v.jpg",
+    "/media/bat-cworth-side.jpg"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Cworth Energy"
+    },
+    {
+     "label": "Model",
+     "value": "LBF-48300C"
+    }
+   ],
+   "published": true,
+   "featured": true,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  {
+   "id": "p4",
+   "name": "Cworth Energy 12V 100Ah LiFePO4",
+   "slug": "cworth-energy-12v-100ah-lifepo4",
+   "categoryId": "c2",
+   "summary": "Compact lithium iron phosphate battery.",
+   "description": "Compact lithium iron phosphate battery. Contact us to confirm specifications, availability and pricing, and to check that it suits your system.",
+   "price": null,
+   "availability": "on_request",
+   "stock": 0,
+   "images": [
+    "/media/bat-cworth-12v.jpg"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Cworth Energy"
+    },
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "100Ah"
+    },
+    {
+     "label": "Chemistry",
+     "value": "LiFePO4"
+    }
+   ],
+   "published": true,
+   "featured": true,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  {
+   "id": "p5",
+   "name": "Haisic Lithium Battery",
+   "slug": "haisic-lithium-battery",
+   "categoryId": "c2",
+   "summary": "Wall or floor lithium storage unit with front display.",
+   "description": "Wall or floor lithium storage unit with front display. Contact us to confirm specifications, availability and pricing, and to check that it suits your system.",
+   "price": null,
+   "availability": "on_request",
+   "stock": 0,
+   "images": [
+    "/media/bat-haisic.jpg"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Haisic"
+    }
+   ],
+   "published": true,
+   "featured": false,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  {
+   "id": "p6",
+   "name": "Haisic 25.6V Lithium Battery",
+   "slug": "haisic-25-6v-lithium-battery",
+   "categoryId": "c2",
+   "summary": "Lithium battery as labelled on the supplied crates.",
+   "description": "Lithium battery as labelled on the supplied crates. Contact us to confirm specifications, availability and pricing, and to check that it suits your system.",
+   "price": null,
+   "availability": "on_request",
+   "stock": 0,
+   "images": [
+    "/media/bat-haisic-crates.jpg"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Haisic"
+    },
+    {
+     "label": "Voltage",
+     "value": "25.6V"
+    },
+    {
+     "label": "Energy",
+     "value": "5038.4Wh"
+    }
+   ],
+   "published": true,
+   "featured": false,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  {
+   "id": "p7",
+   "name": "SRNE All-in-One Energy System",
+   "slug": "srne-all-in-one-energy-system",
+   "categoryId": "c3",
+   "summary": "Floor-standing unit with a circular status display.",
+   "description": "Floor-standing unit with a circular status display. Contact us to confirm specifications, availability and pricing, and to check that it suits your system.",
+   "price": null,
+   "availability": "on_request",
+   "stock": 0,
+   "images": [
+    "/media/inv-srne-aio.jpg"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "SRNE"
+    }
+   ],
+   "published": true,
+   "featured": true,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  {
+   "id": "p8",
+   "name": "SRNE Solar Inverter",
+   "slug": "srne-solar-inverter",
+   "categoryId": "c3",
+   "summary": "Wall-mounted solar inverter with front display.",
+   "description": "Wall-mounted solar inverter with front display. Contact us to confirm specifications, availability and pricing, and to check that it suits your system.",
+   "price": null,
+   "availability": "on_request",
+   "stock": 0,
+   "images": [
+    "/media/inv-srne.jpg"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "SRNE"
+    },
+    {
+     "label": "Mounting",
+     "value": "Wall"
+    }
+   ],
+   "published": true,
+   "featured": false,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  {
+   "id": "p9",
+   "name": "Wall-Mounted Hybrid Inverter",
+   "slug": "wall-mounted-hybrid-inverter",
+   "categoryId": "c3",
+   "summary": "Inverter options for single or multi-unit setups.",
+   "description": "Inverter options for single or multi-unit setups. Contact us to confirm specifications, availability and pricing, and to check that it suits your system.",
+   "price": null,
+   "availability": "on_request",
+   "stock": 0,
+   "images": [
+    "/media/inv-wall.jpg"
+   ],
+   "specs": [
+    {
+     "label": "Mounting",
+     "value": "Wall"
+    },
+    {
+     "label": "Rating",
+     "value": "Confirm on enquiry"
+    }
+   ],
+   "published": true,
+   "featured": false,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  {
+   "id": "p10",
+   "name": "DC & AC Protection Components",
+   "slug": "dc-ac-protection-components",
+   "categoryId": "c4",
+   "summary": "Breakers and surge protection for solar systems.",
+   "description": "Breakers and surge protection for solar systems. Contact us to confirm specifications, availability and pricing, and to check that it suits your system.",
+   "price": null,
+   "availability": "on_request",
+   "stock": 0,
+   "images": [
+    "/media/db-a.jpg"
+   ],
+   "specs": [
+    {
+     "label": "Use",
+     "value": "Solar system protection"
+    }
+   ],
+   "published": true,
+   "featured": false,
+   "seoTitle": "",
+   "seoDescription": ""
+  },
+  {
+   "id": "p11",
+   "name": "Distribution Board Assembly",
+   "slug": "distribution-board-assembly",
+   "categoryId": "c5",
+   "summary": "Board assembly with breakers, busbars and labelled wiring.",
+   "description": "Board assembly with breakers, busbars and labelled wiring. Contact us to confirm specifications, availability and pricing, and to check that it suits your system.",
+   "price": null,
+   "availability": "on_request",
+   "stock": 0,
+   "images": [
+    "/media/db-b.jpg",
+    "/media/db-a.jpg"
+   ],
+   "specs": [
+    {
+     "label": "Use",
+     "value": "Power distribution"
+    }
+   ],
+   "published": true,
+   "featured": false,
+   "seoTitle": "",
+   "seoDescription": ""
+  }
+ ],
+ "projects": [
+  {
+   "id": "j1",
+   "title": "Solar carport array",
+   "category": "Solar Carport",
+   "description": "Elevated panel structure that shades parking while generating power.",
+   "location": "",
+   "completedOn": "",
+   "featured": true,
+   "images": [
+    "/media/p6-b.jpg",
+    "/media/p6-a.jpg"
+   ],
+   "videos": [
+    "/videos/p6.mp4",
+    "/videos/p6b.mp4"
+   ]
+  },
+  {
+   "id": "j2",
+   "title": "Ground-mounted panel structure",
+   "category": "Panel Mounting",
+   "description": "Mounting frames and panel rows being assembled on site.",
+   "location": "",
+   "completedOn": "",
+   "featured": true,
+   "images": [
+    "/media/p4-a.jpg",
+    "/videos/p4.jpg"
+   ],
+   "videos": [
+    "/videos/p4.mp4"
+   ]
+  },
+  {
+   "id": "j3",
+   "title": "Rack battery system with Deye inverter",
+   "category": "Inverter & Battery",
+   "description": "Rack-mounted lithium storage and inverter commissioning.",
+   "location": "",
+   "completedOn": "",
+   "featured": true,
+   "images": [
+    "/media/p5-a.jpg",
+    "/media/p5-b.jpg"
+   ],
+   "videos": [
+    "/videos/p5.mp4"
+   ]
+  },
+  {
+   "id": "j4",
+   "title": "Twin inverter and battery cabinets",
+   "category": "Inverter & Battery",
+   "description": "Paired battery cabinets and inverters with protection enclosures.",
+   "location": "",
+   "completedOn": "",
+   "featured": false,
+   "images": [
+    "/media/p8-b.jpg",
+    "/media/p8-a.jpg"
+   ],
+   "videos": []
+  },
+  {
+   "id": "j5",
+   "title": "Multi-inverter battery bank",
+   "category": "Inverter & Battery",
+   "description": "Several wall-mounted inverters feeding a bank of lithium batteries.",
+   "location": "",
+   "completedOn": "",
+   "featured": false,
+   "images": [
+    "/media/p2-a.jpg"
+   ],
+   "videos": [
+    "/videos/p2.mp4"
+   ]
+  },
+  {
+   "id": "j6",
+   "title": "Hybrid inverter installation",
+   "category": "Inverter & Battery",
+   "description": "Inverter wall with lithium battery cabinets.",
+   "location": "",
+   "completedOn": "",
+   "featured": false,
+   "images": [
+    "/media/p3-a.jpg",
+    "/media/p3-b.jpg"
+   ],
+   "videos": [
+    "/videos/p3.mp4"
+   ]
+  },
+  {
+   "id": "j7",
+   "title": "Compact inverter room",
+   "category": "Inverter & Battery",
+   "description": "Two inverters with a three-unit battery set.",
+   "location": "",
+   "completedOn": "",
+   "featured": false,
+   "images": [
+    "/media/p1-a.jpg",
+    "/media/p1-b.jpg"
+   ],
+   "videos": [
+    "/videos/p1.mp4"
+   ]
+  },
+  {
+   "id": "j8",
+   "title": "Protection and distribution wiring",
+   "category": "Electrical Works",
+   "description": "Distribution and protection wiring for a solar power system.",
+   "location": "",
+   "completedOn": "",
+   "featured": false,
+   "images": [
+    "/media/db-b.jpg",
+    "/media/p9-a.jpg",
+    "/media/p9-b.jpg"
+   ],
+   "videos": []
+  }
+ ],
+ "services": [
+  {
+   "id": "s1",
+   "title": "Solar Power Installation",
+   "slug": "solar-power-installation",
+   "summary": "Complete solar power systems for homes and businesses.",
+   "description": "Complete solar power systems for homes and businesses. We start by understanding your load and site, then recommend a suitable setup.",
+   "points": [
+    "Load assessment",
+    "System design",
+    "Installation and testing"
+   ],
+   "image": "/media/p6-b.jpg"
+  },
+  {
+   "id": "s2",
+   "title": "Inverter Systems",
+   "slug": "inverter-systems",
+   "summary": "Supply and setup of inverters matched to your power needs.",
+   "description": "Supply and setup of inverters matched to your power needs. We start by understanding your load and site, then recommend a suitable setup.",
+   "points": [
+    "Inverter sizing",
+    "Protection and changeover wiring",
+    "Configuration"
+   ],
+   "image": "/media/p3-a.jpg"
+  },
+  {
+   "id": "s3",
+   "title": "Lithium Battery Solutions",
+   "slug": "lithium-battery-solutions",
+   "summary": "Lithium energy storage for dependable backup power.",
+   "description": "Lithium energy storage for dependable backup power. We start by understanding your load and site, then recommend a suitable setup.",
+   "points": [
+    "Capacity planning",
+    "Battery bank installation",
+    "Inverter pairing"
+   ],
+   "image": "/media/p5-a.jpg"
+  },
+  {
+   "id": "s4",
+   "title": "Solar Panel Installation",
+   "slug": "solar-panel-installation",
+   "summary": "Rooftop, ground-mounted and carport panel mounting.",
+   "description": "Rooftop, ground-mounted and carport panel mounting. We start by understanding your load and site, then recommend a suitable setup.",
+   "points": [
+    "Mounting structure",
+    "Panel placement",
+    "DC cabling"
+   ],
+   "image": "/media/p4-a.jpg"
+  },
+  {
+   "id": "s5",
+   "title": "Electrical Installation",
+   "slug": "electrical-installation",
+   "summary": "Wiring, distribution boards and protection devices.",
+   "description": "Wiring, distribution boards and protection devices. We start by understanding your load and site, then recommend a suitable setup.",
+   "points": [
+    "Building wiring",
+    "Distribution boards",
+    "Surge and overload protection"
+   ],
+   "image": "/media/db-b.jpg"
+  },
+  {
+   "id": "s6",
+   "title": "Solar System Maintenance",
+   "slug": "solar-system-maintenance",
+   "summary": "Inspection and fault-finding to keep your system working.",
+   "description": "Inspection and fault-finding to keep your system working. We start by understanding your load and site, then recommend a suitable setup.",
+   "points": [
+    "System health checks",
+    "Troubleshooting",
+    "Panel and connection care"
+   ],
+   "image": "/media/p5-b.jpg"
+  }
+ ],
+ "content": {
+  "heroHeading": "Reliable solar power, properly installed.",
+  "heroDescription": "Solar, inverter, lithium battery and electrical solutions from Port Harcourt.",
+  "heroVideo": "/videos/hero.mp4",
+  "heroImage": "/videos/hero-poster.jpg",
+  "aboutTitle": "Power you can plan around",
+  "aboutBody": "Titled Solar and Electrical Services Limited is a Nigerian solar energy and electrical solutions company based in Port Harcourt. We supply equipment and install solar, inverter, battery and electrical systems.",
+  "aboutImage": "/media/p8-a.jpg",
+  "mission": "To deliver dependable, well-installed solar and electrical solutions that put the customer first.",
+  "vision": "To be a trusted name in clean, reliable power.",
+  "servicesHeading": "What we do",
+  "servicesIntro": "From the first assessment to ongoing maintenance.",
+  "ctaHeading": "Tell us what you need to power",
+  "ctaText": "Call, chat on WhatsApp or send a request and we will discuss the right system.",
+  "footerText": "Solar energy and electrical solutions.",
+  "facebookName": "Titled Solar",
+  "facebookUrl": "https://www.facebook.com/search/top?q=Titled%20Solar",
+  "instagramUrl": "",
+  "seoTitle": "Titled Solar | Solar & Electrical Services in Port Harcourt",
+  "seoDescription": "Solar panels, inverters, lithium batteries and electrical installation by Titled Solar and Electrical Services Limited, Port Harcourt."
+ },
+ "branding": {
+  "companyName": "Titled Solar and Electrical Services Limited",
+  "shortName": "Titled Solar",
+  "phone": "08037325181",
+  "whatsapp": "08037325181",
+  "email": "",
+  "address": "#31 Ede Street, Ogbunabali, Port Harcourt, Rivers State, Nigeria",
+  "logo": "",
+  "favicon": "/brand/favicon.png",
+  "primary": "#092B70",
+  "secondary": "#FF7900",
+  "accent": "#FFB51B"
+ }
+}
